@@ -3,34 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wedding Invitation – Tisson & Bona</title>
+<title>Wedding Invitation – Ann Angelin &amp; Immanuel Jeremiah</title>
 
-  <meta name="description" content="You are invited to the Wedding of Tisson &amp; Bona!">
+  <meta name="description" content="You are invited to the Wedding of Ann Angelin &amp; Immanuel Jeremiah!">
 
   <!-- Open Graph / Link Previews -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Tisson &amp; Bona | Wedding Invitation 💍">
+  <meta property="og:title" content="Ann Angelin &amp; Immanuel Jeremiah | Wedding Invitation 💍">
   <meta property="og:description" content="You're joyfully invited to our Wedding celebration!">
-  <meta property="og:image" content="https://tisson-and-bona.vercel.app/thum.jpeg">
-  <meta property="og:url" content="https://tisson-and-bona.vercel.app/">
+  <meta property="og:image" content="https://angelin-weds-immanuel.vercel.app/thum.png">
+  <meta property="og:url" content="https://angelin-weds-immanuel.vercel.app/">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;700;900&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --midnight:    #0b1220;
-  --deep-navy:   #111d30;
-  --dusk-blue:   #1a2b44;
-  --steel-blue:  #243653;
-  --mist:        #3a5270;
-  --rain-silver: #8ba3bc;
-  --fog:         #c5d4e3;
-  --cream:       #f0e8d8;
-  --amber-glow:  #e8a830;
-  --amber-soft:  #f5c862;
-  --amber-warm:  #c4801a;
-  --blush-pink:  #e8a0a0;
+  --midnight:    #140c08;
+  --deep-navy:   #23160e;
+  --dusk-blue:   #372314;
+  --steel-blue:  #503723;
+  --mist:        #825f44;
+  --rain-silver: #b49b80;
+  --fog:         #d2c3b2;
+  --cream:       #f0e4d2;
+  --amber-glow:  #d2a550;
+  --amber-soft:  #ebc36e;
+  --amber-warm:  #af782d;
+  --blush-pink:  #c8a591;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -59,7 +59,7 @@ body {
 .hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url('bg.PNG');
+  background-image: url('bg.jpeg');
   background-size: cover;
   background-position: center top;
   transform: scale(1.05);
@@ -720,6 +720,11 @@ footer {
 </style>
 </head>
 <body>
+<audio id="bg-music" loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+<canvas id="petal-canvas"></canvas>
+
 <!-- ─── HERO ─── -->
 <section class="hero" id="hero">
   <div class="hero-bg" id="heroBg"></div>
@@ -727,11 +732,11 @@ footer {
   <canvas class="rain-canvas" id="rainCanvas"></canvas>
 
   <div class="hero-content">
-    <p class="hero-bismillah">To God Be The Glory</p>
+    <p class="hero-bismillah">  He has made everything beautiful in His time  </p>
     <p class="hero-subtitle">Wedding Invitation</p>
-    <h1 class="hero-names">Ann Angelin <span class="hero-amp">&</span> Immanuel</h1>
+    <h1 class="hero-names">Angelin <br><span class="hero-amp">&</span><br> Immanuel </h1>
     <div class="hero-divider"><span class="divider-dot">✦</span></div>
-    <p class="hero-date-line">Friday · 10 July 2026  |  Friday · 17 July 2026</p>
+    <p class="hero-date-line">Friday · 10 July 2026 · Bangalore  |  Friday · 17 July 2026 · Trivandrum</p>
   </div>
 
   <div class="scroll-cue" id="scrollCue">
@@ -745,10 +750,8 @@ footer {
 
   <!-- QUOTE -->
   <section class="quote-section reveal">
-    <p class="quote-translation" style="font-size:clamp(1.3rem,3vw,1.9rem);color:var(--amber-soft);font-style:normal;">
-      ❝ He has made everything beautiful in His time ❞
-    </p>
-
+    <p class="quote-translation" style="font-size:clamp(1.3rem,3vw,1.9rem);color:var(--amber-soft);font-style:normal;">❝ He has made everything beautiful in His time ❞</p>
+    
     <div class="gold-line"></div>
     <p class="quote-ref">— Ecclesiastes 3 : 11</p>
   </section>
@@ -761,10 +764,10 @@ footer {
 
     <div class="parents-grid">
       <div class="parents-side">
-        <p class="parents-side-label">Bride's Family</p>
-        <p class="parent-name">Late Mr. Mathew Samuel</p>
+        <p class="parents-side-label">Groom's Family</p>
+        <p class="parent-name"><span class="parent-late">† Late</span> Mr. Udhay Kumar</p>
         <p class="parent-role">Father</p>
-        <p class="parent-name" style="margin-top:12px">Mrs. Jancy Mathew</p>
+        <p class="parent-name" style="margin-top:12px">Mrs. Beenaa</p>
         <p class="parent-role">Mother</p>
       </div>
 
@@ -775,10 +778,10 @@ footer {
       </div>
 
       <div class="parents-side">
-        <p class="parents-side-label">Groom's Family</p>
-        <p class="parent-name">Late Mr. Udhay Kumar</p>
+        <p class="parents-side-label">Bride's Family</p>
+        <p class="parent-name"><span class="parent-late">† Late</span> Mr. Mathew Samuel</p>
         <p class="parent-role">Father</p>
-        <p class="parent-name" style="margin-top:12px">Mrs. Beenaa</p>
+        <p class="parent-name" style="margin-top:12px">Mrs. Jancy Mathew</p>
         <p class="parent-role">Mother</p>
       </div>
     </div>
@@ -789,25 +792,18 @@ footer {
     <div class="invite-card">
       <p class="invite-text">
         With hearts full of joy and gratitude to God,<br>
-        we cordially invite your esteemed presence and blessings,<br>
-        along with your family, to celebrate the joyous union of<br><br>
-
-        <strong>Ann Angelin Mathew</strong><br>
-        <span style="color:var(--rain-silver);font-size:0.9em;">
-          Daughter of Late Mr. Mathew Samuel &amp; Mrs. Jancy Mathew
-        </span><br><br>
-
-        <span style="color:var(--amber-glow);font-style:italic;font-size:1.1em;">
-          with
-        </span><br><br>
-
+        we joyfully invite you to celebrate the<br><br>
+        <strong>Holy Matrimony</strong><br><br>
+        of our beloved<br><br>
         <strong>Immanuel Jeremiah</strong><br>
-        <span style="color:var(--rain-silver);font-size:0.9em;">
-          Son of Late Mr. Udhay Kumar &amp; Mrs. Beenaa
-        </span><br><br>
-
-        who will vow their lives to one another<br>
-        and be united as one in Christ.
+        <span style="color:var(--rain-silver);font-size:0.9em;">Son of Late Mr. Udhay Kumar &amp; Mrs. Beenaa</span><br><br>
+        <span style="color:var(--amber-glow);font-style:italic;font-size:1.1em;">with</span><br><br>
+        <strong>Ann Angelin Mathew</strong><br>
+        <span style="color:var(--rain-silver);font-size:0.9em;">Daughter of Late Mr. Mathew Samuel &amp; Mrs. Jancy Mathew</span><br><br>
+        <span style="color:var(--fog);font-size:0.92em;">who will vow their lives to one another and be united as one in Christ</span><br><br>
+        <span style="color:var(--amber-glow);font-size:0.88em;">Friday, 10th July 2026 · 4:30 PM<br>St. Andrew's CSI Church, Cubbon Road, Bangalore</span><br>
+        <span style="color:var(--rain-silver);font-size:0.82em;">Reception from 7:00 PM · Trinity Church Hall, MG Road, Bangalore</span><br><br>
+        <span style="color:var(--amber-soft);font-size:0.88em;">Wedding Reception – Trivandrum<br>Friday, 17th July 2026 · 6:00 PM<br>Bishop Pereira Hall, Palayam, Thiruvananthapuram</span>
       </p>
     </div>
   </section>
@@ -816,76 +812,58 @@ footer {
   <section class="details-section">
     <div class="reveal">
       <p class="section-label">Mark Your Calendar</p>
-      <h2 class="section-title">Wedding Details</h2>
+      <h2 class="section-title">Event Details</h2>
       <div class="gold-line"></div>
     </div>
 
     <div class="event-cards reveal">
-
       <div class="event-card">
         <div class="event-card-icon">◈</div>
-        <p class="event-card-label">Wedding Ceremony</p>
+        <p class="event-card-label">Date</p>
         <p class="event-card-value">
           Friday · 10 July 2026<br>
-          <span class="highlight">4:30 PM</span>
+          <span class="highlight">Holy Matrimony: 4:30 PM</span><br>
+          <span class="highlight">Reception: 7:00 PM onwards</span>
         </p>
       </div>
-
       <div class="event-card">
         <div class="event-card-icon">◈</div>
-        <p class="event-card-label">Church Venue</p>
+        <p class="event-card-label">Reception Time</p>
+        <p class="event-card-value">
+          <span class="highlight">7:00 PM onwards</span><br>
+          <span style="color:var(--rain-silver);font-size:0.85rem;">10 July 2026</span>
+        </p>
+      </div>
+      <div class="event-card">
+        <div class="event-card-icon">◈</div>
+        <p class="event-card-label">Venue</p>
         <p class="event-card-value">
           <span class="highlight">St. Andrew's CSI Church</span><br>
-          Cubbon Road, Bangalore, 560001
+          Cubbon Road, Bangalore<br><span style="color:var(--rain-silver);font-size:0.85rem;">(Holy Matrimony · 4:30 PM)</span>
         </p>
       </div>
-
-      <div class="event-card">
-        <div class="event-card-icon">◈</div>
-        <p class="event-card-label">Reception</p>
-        <p class="event-card-value">
-          Friday · 10 July 2026<br>
-          <span class="highlight">7:00 PM onwards</span><br>
-          Trinity Church Hall,<br>
-          No.10/11/12, Trinity Church Complex,<br>
-          Off MG Gowthamapuram, Jogupalya 560008,<br>
-          MG Road, Bangalore
-        </p>
-      </div>
-
     </div>
 
     <!-- TIMING -->
     <div class="reveal">
       <p class="section-label" style="margin-bottom:16px">Programme</p>
-
       <div class="timing-block">
-
         <div class="timing-item">
-          <p class="timing-name">Wedding Ceremony</p>
+          <p class="timing-name">Holy Matrimony</p>
           <p class="timing-time">4:30 PM</p>
-          <p class="timing-note">10 July 2026</p>
+          <p class="timing-note">10 July 2026 · Bangalore</p>
         </div>
-
-        <div class="timing-item">
-          <p class="timing-name">Reception</p>
-          <p class="timing-time">7:00 PM</p>
-          <p class="timing-note">10 July 2026</p>
-        </div>
-
         <div class="timing-item">
           <p class="timing-name">Trivandrum Reception</p>
           <p class="timing-time">6:00 PM</p>
-          <p class="timing-note">17 July 2026</p>
+          <p class="timing-note">17 July 2026 · Trivandrum</p>
         </div>
-
       </div>
     </div>
 
     <!-- COUNTDOWN -->
     <div class="reveal">
       <p class="section-label" style="margin-bottom:16px">Counting Down</p>
-
       <div id="countdown">
         <div class="time-box"><span id="days">00</span><small>Days</small></div>
         <div class="time-box"><span id="hours">00</span><small>Hours</small></div>
@@ -896,133 +874,52 @@ footer {
 
     <!-- BUTTONS -->
     <div class="reveal">
-
-      <a href="https://maps.google.com" target="_blank" class="location-btn">
-        <span>Wedding Church Location</span>
+      <a href="https://share.google/BFEe4S5ol3pGjEfS8" target="_blank" class="location-btn">
+        <span>Wedding Venue Bangalore</span>
         <span class="btn-arrow">→</span>
       </a>
-
-      <a href="https://maps.google.com" target="_blank" class="location-btn" style="margin-left:10px;margin-top:12px;">
-        <span>Reception Hall Location</span>
+      <a href="https://share.google/JvJbO0uJw86M599ic" target="_blank" class="location-btn" style="margin-left:10px;margin-top:12px;">
+        <span>Reception Trivandrum</span>
         <span class="btn-arrow">→</span>
       </a>
-
-      <a href="https://maps.google.com" target="_blank" class="location-btn" style="margin-left:10px;margin-top:12px;">
-        <span>Trivandrum Reception Location</span>
-        <span class="btn-arrow">→</span>
-      </a>
-
       <a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="whatsapp-btn">
         <span>WhatsApp RSVP</span>
       </a>
-
     </div>
   </section>
 
-  <!-- RSVP -->
-  <section class="invite-section reveal" style="padding-bottom: 20px;">
 
-    <p class="section-label">Join Us</p>
-
-    <h2 class="section-title">Will You Attend?</h2>
-
-    <p style="font-family:'Cormorant Garamond',serif; font-style:italic; color:var(--amber-glow); margin: 8px 0 24px; font-size:1.1rem;">
-      Your presence and blessings will make our joy complete ✨
-    </p>
-
-    <div class="gold-line"></div>
-
-    <div style="margin-top: 32px; display: flex; flex-direction: column; gap: 14px; max-width: 420px; margin-left: auto; margin-right: auto;">
-
-      <button onclick="handleRSVP('yes')" id="btn-yes" style="
-        display: flex; align-items: center; gap: 16px;
-        background: var(--dusk-blue); border: 1px solid var(--steel-blue);
-        border-radius: 14px; padding: 20px 24px; cursor: pointer;
-        color: var(--cream); font-family: 'Cormorant Garamond', serif;
-        font-size: 1.2rem; text-align: left; transition: border-color 0.3s, background 0.3s;
-        width: 100%;
-      ">
-        <span style="width:36px;height:36px;border-radius:50%;background:rgba(72,199,142,0.15);
-          border:1px solid #48c78e; display:flex;align-items:center;justify-content:center;
-          font-size:1rem; flex-shrink:0;">✓</span>
-
-        <span style="color: var(--cream);">Yes, We Will Attend ❤️</span>
-      </button>
-
-      <button onclick="handleRSVP('no')" id="btn-no" style="
-        display: flex; align-items: center; gap: 16px;
-        background: var(--dusk-blue); border: 1px solid var(--steel-blue);
-        border-radius: 14px; padding: 20px 24px; cursor: pointer;
-        color: var(--rain-silver); font-family: 'Cormorant Garamond', serif;
-        font-size: 1.2rem; font-style: italic; text-align: left; transition: border-color 0.3s, background 0.3s;
-        width: 100%;
-      ">
-        <span style="width:36px;height:36px;border-radius:50%;background:rgba(232,100,100,0.12);
-          border:1px solid #e86464; display:flex;align-items:center;justify-content:center;
-          font-size:1rem; flex-shrink:0;">✕</span>
-
-        <span>Unfortunately, We Can't Make It</span>
-      </button>
-
-    </div>
-
-    <p id="rsvp-msg" style="margin-top: 20px; font-family:'Cormorant Garamond',serif;
-      font-size:1.1rem; color:var(--amber-soft); opacity:0; transition: opacity 0.5s;">
-    </p>
-
-  </section>
 
   <!-- GALLERY -->
   <section class="gallery-section reveal">
-
-    <p class="section-label">Celebrating Love</p>
-
-    <h2 class="section-title">Our Journey</h2>
-
+    <p class="section-label">Captured Moments</p>
+    <h2 class="section-title">Our Story</h2>
     <div class="gold-line"></div>
-
     <div class="gallery-grid">
+      
       <div class="gallery-item">
-        <img src="bg.PNG" alt="Wedding Couple">
+        <img src="bg.jpeg" alt="Our Moment">
       </div>
     </div>
-
   </section>
 
 </div>
 
 <!-- FOOTER -->
 <footer>
-
   <div class="footer-ornament">
     <div class="footer-ornament-line"></div>
     <div class="footer-diamond"></div>
     <div class="footer-ornament-line"></div>
   </div>
-
-  <p class="footer-dua" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.4rem;direction:ltr;">
-    ❝ What therefore God hath joined together, let not man put asunder ❞ — Mark 10:9
-  </p>
-
-  <p style="font-size:0.7rem;color:var(--mist);letter-spacing:0.2em;margin:8px 0 20px;">
-    May God bless your union
-  </p>
-
-  <p class="footer-names">
-    Ann Angelin <span class="footer-amp">&</span> Immanuel
-  </p>
-
-  <p class="footer-meta">
-    Wedding: 10 July 2026 · St. Andrew's CSI Church, Cubbon Road, Bangalore, 560001<br>
-    Reception: 10 July 2026 · Trinity Church Hall, Off MG Road, Bangalore<br>
-    Trivandrum Reception: 17 July 2026 · Bishop Pereira Hall, Palayam, Thiruvananthapuram
-  </p>
-
+  <p class="footer-dua" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.4rem;direction:ltr;">❝ He has made everything beautiful in His time ❞ — Ecclesiastes 3:11</p>
+  <p style="font-size:0.7rem;color:var(--mist);letter-spacing:0.2em;margin:8px 0 20px;">May God bless your union</p>
+  <p class="footer-names">Ann Angelin <span class="footer-amp">&</span> Immanuel Jeremiah</p>
+  <p class="footer-meta">Holy Matrimony: 10 July 2026 · St. Andrew's CSI Church, Cubbon Road, Bangalore<br>Reception: 17 July 2026 · Bishop Pereira Hall, Palayam, Thiruvananthapuram</p>
 </footer>
 
-<audio id="bg-music" loop>
-  <source src="song.mp3" type="audio/mpeg">
-</audio>
+<audio id="bg-music" loop><source src="song.mp3" type="audio/mpeg"></audio>
+
 <script>
 /* ─── RAIN ─── */
 (function(){
@@ -1060,7 +957,7 @@ document.getElementById('scrollCue').addEventListener('click',()=>{
 });
 
 /* ─── COUNTDOWN ─── */
-const target=new Date("August 5, 2026 12:00:00").getTime();
+const target=new Date("July 10, 2026 16:30:00").getTime();
 function pad(n){return String(Math.max(0,n)).padStart(2,'0');}
 function tick(){
   const d=target-Date.now();
